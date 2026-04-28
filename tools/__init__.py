@@ -1,0 +1,1 @@
+# ADK-compatible function tools
